@@ -25,7 +25,7 @@
     </g>
     <g transform="translate(30 137)" style="animation: fadein 0.4s ease-in-out forwards; animation-delay: 0.45000000000000007s; opacity:0">
       <text x="0" y="0" class="lbl">🐛  Total Issues</text>
-      <text x="320" y="0" class="val">3</text>
+      <text x="320" y="0" class="val">2</text>
     </g>
     <g transform="translate(30 162)" style="animation: fadein 0.4s ease-in-out forwards; animation-delay: 0.55s; opacity:0">
       <text x="0" y="0" class="lbl">📦  Contributed to (last year)</text>
@@ -37,7 +37,7 @@
       stroke-linecap="round" transform="rotate(-90)"
       stroke-dasharray="264" stroke-dashoffset="66"
       style="animation: grow 1s ease-in-out forwards"/>
-    <text y="-2" class="ring-num">2,672</text>
+    <text y="-2" class="ring-num">2,670</text>
     <text y="14" class="ring-cap">contributions</text>
     <text y="26" class="ring-cap">this year</text>
   </g>
