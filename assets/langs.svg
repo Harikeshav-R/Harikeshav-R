@@ -8,23 +8,23 @@
   <rect x="0.5" y="0.5" rx="8" width="479" height="193" fill="#0D1117" stroke="#1b2430"/>
   <text x="25" y="35" class="title">Most Used Languages</text>
   <clipPath id="r"><rect x="25" y="55" width="430" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#r)"><rect x="25.00" y="55" width="171.83" height="10" fill="#dea584"/><rect x="196.83" y="55" width="154.91" height="10" fill="#3178c6"/><rect x="351.73" y="55" width="47.61" height="10" fill="#3572A5"/><rect x="399.34" y="55" width="26.34" height="10" fill="#555555"/><rect x="425.68" y="55" width="13.89" height="10" fill="#f1e05a"/><rect x="439.57" y="55" width="6.33" height="10" fill="#F05138"/><rect x="445.90" y="55" width="4.95" height="10" fill="#f34b7d"/><rect x="450.84" y="55" width="4.16" height="10" fill="#e34c26"/></g>
+  <g clip-path="url(#r)"><rect x="25.00" y="55" width="170.11" height="10" fill="#dea584"/><rect x="195.11" y="55" width="153.36" height="10" fill="#3178c6"/><rect x="348.48" y="55" width="49.73" height="10" fill="#3572A5"/><rect x="398.20" y="55" width="26.51" height="10" fill="#555555"/><rect x="424.71" y="55" width="13.75" height="10" fill="#f1e05a"/><rect x="438.46" y="55" width="6.26" height="10" fill="#F05138"/><rect x="444.73" y="55" width="5.37" height="10" fill="#f34b7d"/><rect x="450.10" y="55" width="4.90" height="10" fill="#a53b70"/></g>
   <g transform="translate(25 90)" style="animation: fadein 0.4s ease forwards; animation-delay:0.1s; opacity:0">
         <circle cx="6" cy="-4" r="6" fill="#dea584"/>
         <text x="20" y="0" class="lg">Rust</text>
-        <text x="200" y="0" class="lgp">40.0%</text>
+        <text x="200" y="0" class="lgp">39.6%</text>
       </g><g transform="translate(255 90)" style="animation: fadein 0.4s ease forwards; animation-delay:0.17s; opacity:0">
         <circle cx="6" cy="-4" r="6" fill="#3178c6"/>
         <text x="20" y="0" class="lg">TypeScript</text>
-        <text x="200" y="0" class="lgp">36.0%</text>
+        <text x="200" y="0" class="lgp">35.7%</text>
       </g><g transform="translate(25 114)" style="animation: fadein 0.4s ease forwards; animation-delay:0.24000000000000002s; opacity:0">
         <circle cx="6" cy="-4" r="6" fill="#3572A5"/>
         <text x="20" y="0" class="lg">Python</text>
-        <text x="200" y="0" class="lgp">11.1%</text>
+        <text x="200" y="0" class="lgp">11.6%</text>
       </g><g transform="translate(255 114)" style="animation: fadein 0.4s ease forwards; animation-delay:0.31000000000000005s; opacity:0">
         <circle cx="6" cy="-4" r="6" fill="#555555"/>
         <text x="20" y="0" class="lg">C</text>
-        <text x="200" y="0" class="lgp">6.1%</text>
+        <text x="200" y="0" class="lgp">6.2%</text>
       </g><g transform="translate(25 138)" style="animation: fadein 0.4s ease forwards; animation-delay:0.38s; opacity:0">
         <circle cx="6" cy="-4" r="6" fill="#f1e05a"/>
         <text x="20" y="0" class="lg">JavaScript</text>
@@ -38,8 +38,8 @@
         <text x="20" y="0" class="lg">C++</text>
         <text x="200" y="0" class="lgp">1.2%</text>
       </g><g transform="translate(255 162)" style="animation: fadein 0.4s ease forwards; animation-delay:0.5900000000000001s; opacity:0">
-        <circle cx="6" cy="-4" r="6" fill="#e34c26"/>
-        <text x="20" y="0" class="lg">HTML</text>
-        <text x="200" y="0" class="lgp">1.0%</text>
+        <circle cx="6" cy="-4" r="6" fill="#a53b70"/>
+        <text x="20" y="0" class="lg">Sass</text>
+        <text x="200" y="0" class="lgp">1.1%</text>
       </g>
 </svg>
